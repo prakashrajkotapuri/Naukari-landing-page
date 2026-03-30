@@ -74,7 +74,7 @@ This project was created to:
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Authors
 
 **Prakash Raj Kotapuri**
 **Sathya Sai Teja**
